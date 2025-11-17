@@ -1,0 +1,159 @@
+/* 🌈 Background Setup */
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dce8ff 0%, #f7f4ff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 📦 Container */
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 40px 35px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+}
+
+/* 🧠 Logo & Brand */
+.logo-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.career-logo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 8px;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+.brand {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2c2c54;
+}
+.brand span {
+  color: #4f46e5;
+}
+
+/* 📋 Auth Box */
+.auth-box h2 {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 5px;
+}
+.auth-box p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* 🔤 Input Fields */
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+.input-group label {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 6px;
+  display: block;
+}
+.input-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+}
+.input-group input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px rgba(79, 70, 229, 0.3);
+}
+
+/* 🚫 Error */
+.error {
+  background: #ffe5e5;
+  color: #c0392b;
+  border: 1px solid #ffc6c6;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* 🟣 Primary Button */
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 12px rgba(99, 102, 241, 0.2);
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(99, 102, 241, 0.3);
+}
+.btn-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* 🔁 Toggle */
+.toggle {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #555;
+}
+.toggle span {
+  color: #4f46e5;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.toggle span:hover {
+  text-decoration: underline;
+}
+
+/* 🌍 Footer */
+footer {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #777;
+}
+
+/* ✨ Animations */
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
