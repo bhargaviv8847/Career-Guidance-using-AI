@@ -1,0 +1,3252 @@
+[
+  {
+    "id": 1,
+    "title": "Full-Stack Web Development",
+    "department": "Technology",
+    "difficulty": "Beginner",
+    "duration": "6 months",
+    "slug": "full-stack-web-development",
+    "description": "Full-Stack Web Development is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Presentation",
+      "Interview Prep",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Data Analyst",
+      "Frontend Engineer",
+      "Legal Assistant",
+      "Accounting Associate",
+      "Full-Stack Developer"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Frontend Development (React)",
+    "department": "Technology",
+    "difficulty": "Intermediate",
+    "duration": "6 months",
+    "slug": "frontend-development-react",
+    "description": "Frontend Development (React) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Problem Solving",
+      "Interview Prep",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Finance Analyst",
+      "Legal Assistant",
+      "Data Analyst",
+      "Business Analyst",
+      "UI/UX Designer"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Backend Development (Flask & APIs)",
+    "department": "Technology",
+    "difficulty": "Advanced",
+    "duration": "8–10 months",
+    "slug": "backend-development-flask-apis",
+    "description": "Backend Development (Flask & APIs) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Documentation",
+      "Presentation",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Journalist",
+      "Frontend Engineer",
+      "Digital Marketer",
+      "Graphic Designer",
+      "Finance Analyst"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Android Development (Kotlin)",
+    "department": "Technology",
+    "difficulty": "Beginner",
+    "duration": "8–10 months",
+    "slug": "android-development-kotlin",
+    "description": "Android Development (Kotlin) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Presentation",
+      "Communication",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Finance Analyst",
+      "Nurse Assistant",
+      "Full-Stack Developer",
+      "Data Analyst",
+      "Cybersecurity Analyst"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "iOS Development (SwiftUI)",
+    "department": "Technology",
+    "difficulty": "Beginner",
+    "duration": "6 months",
+    "slug": "ios-development-swiftui",
+    "description": "iOS Development (SwiftUI) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Documentation",
+      "Presentation",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Full-Stack Developer",
+      "Legal Assistant",
+      "Cybersecurity Analyst",
+      "Accounting Associate",
+      "Journalist"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "UI/UX Design Fundamentals",
+    "department": "Technology",
+    "difficulty": "Advanced",
+    "duration": "10–12 months",
+    "slug": "ui-ux-design-fundamentals",
+    "description": "UI/UX Design Fundamentals is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Documentation",
+      "Teamwork",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Business Analyst",
+      "Digital Marketer",
+      "Graphic Designer",
+      "Accounting Associate",
+      "Backend Engineer"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Cloud & DevOps (AWS + Docker)",
+    "department": "Technology",
+    "difficulty": "Advanced",
+    "duration": "6 months",
+    "slug": "cloud-devops-aws-docker",
+    "description": "Cloud & DevOps (AWS + Docker) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Documentation",
+      "Problem Solving",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Nurse Assistant",
+      "Business Analyst",
+      "Accounting Associate",
+      "Finance Analyst",
+      "Cybersecurity Analyst"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Cybersecurity & Ethical Hacking",
+    "department": "Technology",
+    "difficulty": "Intermediate",
+    "duration": "8–10 months",
+    "slug": "cybersecurity-ethical-hacking",
+    "description": "Cybersecurity & Ethical Hacking is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Presentation",
+      "Teamwork",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Backend Engineer",
+      "Graphic Designer",
+      "Full-Stack Developer",
+      "Frontend Engineer",
+      "Nurse Assistant"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Data Structures & Algorithms",
+    "department": "Technology",
+    "difficulty": "Advanced",
+    "duration": "10–12 months",
+    "slug": "data-structures-algorithms",
+    "description": "Data Structures & Algorithms is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Communication",
+      "Interview Prep",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Frontend Engineer",
+      "Operations Associate",
+      "Accounting Associate",
+      "Backend Engineer",
+      "UI/UX Designer"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Blockchain & Web3 Basics",
+    "department": "Technology",
+    "difficulty": "Intermediate",
+    "duration": "6 months",
+    "slug": "blockchain-web3-basics",
+    "description": "Blockchain & Web3 Basics is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs",
+      "Communication",
+      "Presentation",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Finance Analyst",
+      "Cloud/DevOps Engineer",
+      "Graphic Designer",
+      "Cybersecurity Analyst",
+      "UI/UX Designer"
+    ],
+    "tools": [
+      "VS Code",
+      "GitHub",
+      "Postman",
+      "Vite",
+      "Railway/Render"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Data Science & Machine Learning",
+    "department": "Data",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "data-science-machine-learning",
+    "description": "Data Science & Machine Learning is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Interview Prep",
+      "Communication",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Business Analyst",
+      "Full-Stack Developer",
+      "Cybersecurity Analyst",
+      "Legal Assistant",
+      "Accounting Associate"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Data Analytics (Python + Power BI)",
+    "department": "Data",
+    "difficulty": "Beginner",
+    "duration": "10–12 months",
+    "slug": "data-analytics-python-power-bi",
+    "description": "Data Analytics (Python + Power BI) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Presentation",
+      "Documentation",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Cloud/DevOps Engineer",
+      "Backend Engineer",
+      "Full-Stack Developer",
+      "Journalist",
+      "UI/UX Designer"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "SQL for Data Work",
+    "department": "Data",
+    "difficulty": "Beginner",
+    "duration": "10–12 months",
+    "slug": "sql-for-data-work",
+    "description": "SQL for Data Work is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Presentation",
+      "Problem Solving",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Full-Stack Developer",
+      "Accounting Associate",
+      "Backend Engineer",
+      "Business Analyst",
+      "Finance Analyst"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "MLOps & Model Deployment",
+    "department": "Data",
+    "difficulty": "Intermediate",
+    "duration": "8–10 months",
+    "slug": "mlops-model-deployment",
+    "description": "MLOps & Model Deployment is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Teamwork",
+      "Interview Prep",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Business Analyst",
+      "Accounting Associate",
+      "Digital Marketer",
+      "Backend Engineer",
+      "Journalist"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Time Series & Forecasting",
+    "department": "Data",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "time-series-forecasting",
+    "description": "Time Series & Forecasting is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Interview Prep",
+      "Presentation",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Accounting Associate",
+      "Graphic Designer",
+      "Business Analyst",
+      "UI/UX Designer",
+      "Nurse Assistant"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "NLP Fundamentals",
+    "department": "Data",
+    "difficulty": "Beginner",
+    "duration": "6 months",
+    "slug": "nlp-fundamentals",
+    "description": "NLP Fundamentals is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Communication",
+      "Teamwork",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Operations Associate",
+      "Finance Analyst",
+      "UI/UX Designer",
+      "Legal Assistant",
+      "Nurse Assistant"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Computer Vision Basics",
+    "department": "Data",
+    "difficulty": "Intermediate",
+    "duration": "6 months",
+    "slug": "computer-vision-basics",
+    "description": "Computer Vision Basics is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Documentation",
+      "Interview Prep",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Frontend Engineer",
+      "Journalist",
+      "Cloud/DevOps Engineer",
+      "Accounting Associate",
+      "Backend Engineer"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Big Data with Spark",
+    "department": "Data",
+    "difficulty": "Intermediate",
+    "duration": "8–10 months",
+    "slug": "big-data-with-spark",
+    "description": "Big Data with Spark is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Teamwork",
+      "Interview Prep",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Finance Analyst",
+      "Cloud/DevOps Engineer",
+      "Frontend Engineer",
+      "Cybersecurity Analyst",
+      "Graphic Designer"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Business Intelligence (BI)",
+    "department": "Data",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "business-intelligence-bi",
+    "description": "Business Intelligence (BI) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Communication",
+      "Problem Solving",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Data Analyst",
+      "Graphic Designer",
+      "Frontend Engineer",
+      "Nurse Assistant",
+      "Legal Assistant"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Applied Statistics for Data",
+    "department": "Data",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "applied-statistics-for-data",
+    "description": "Applied Statistics for Data is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Power BI",
+      "EDA",
+      "ML",
+      "Problem Solving",
+      "Teamwork",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Journalist",
+      "Operations Associate",
+      "Nurse Assistant",
+      "Full-Stack Developer",
+      "Legal Assistant"
+    ],
+    "tools": [
+      "Jupyter",
+      "Power BI",
+      "SQL Workbench",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Accounting & Finance (B.Com/CA)",
+    "department": "Commerce",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "accounting-finance-b-com-ca",
+    "description": "Accounting & Finance (B.Com/CA) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Interview Prep",
+      "Problem Solving",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Accounting Associate",
+      "UI/UX Designer",
+      "Data Analyst",
+      "Backend Engineer",
+      "Frontend Engineer"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Corporate Finance & Valuation",
+    "department": "Commerce",
+    "difficulty": "Intermediate",
+    "duration": "12 months",
+    "slug": "corporate-finance-valuation",
+    "description": "Corporate Finance & Valuation is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Problem Solving",
+      "Interview Prep",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Digital Marketer",
+      "Operations Associate",
+      "Cloud/DevOps Engineer",
+      "Legal Assistant",
+      "Accounting Associate"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Financial Markets (India)",
+    "department": "Commerce",
+    "difficulty": "Beginner",
+    "duration": "10–12 months",
+    "slug": "financial-markets-india",
+    "description": "Financial Markets (India) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Documentation",
+      "Problem Solving",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Cloud/DevOps Engineer",
+      "Frontend Engineer",
+      "Digital Marketer",
+      "Full-Stack Developer",
+      "Backend Engineer"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Taxation Fundamentals (GST)",
+    "department": "Commerce",
+    "difficulty": "Advanced",
+    "duration": "6 months",
+    "slug": "taxation-fundamentals-gst",
+    "description": "Taxation Fundamentals (GST) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Documentation",
+      "Teamwork",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Journalist",
+      "Backend Engineer",
+      "Business Analyst",
+      "Operations Associate",
+      "Nurse Assistant"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Investment Analysis",
+    "department": "Commerce",
+    "difficulty": "Beginner",
+    "duration": "6 months",
+    "slug": "investment-analysis",
+    "description": "Investment Analysis is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Interview Prep",
+      "Documentation",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Business Analyst",
+      "Cybersecurity Analyst",
+      "Cloud/DevOps Engineer",
+      "Nurse Assistant",
+      "Digital Marketer"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Banking Operations & Risk",
+    "department": "Commerce",
+    "difficulty": "Advanced",
+    "duration": "6 months",
+    "slug": "banking-operations-risk",
+    "description": "Banking Operations & Risk is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Communication",
+      "Documentation",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Cybersecurity Analyst",
+      "Journalist",
+      "Data Analyst",
+      "Finance Analyst",
+      "Nurse Assistant"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Cost Accounting & Auditing",
+    "department": "Commerce",
+    "difficulty": "Beginner",
+    "duration": "8–10 months",
+    "slug": "cost-accounting-auditing",
+    "description": "Cost Accounting & Auditing is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Interview Prep",
+      "Problem Solving",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Nurse Assistant",
+      "UI/UX Designer",
+      "Data Analyst",
+      "Legal Assistant",
+      "Business Analyst"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Excel for Finance (Advanced)",
+    "department": "Commerce",
+    "difficulty": "Intermediate",
+    "duration": "6 months",
+    "slug": "excel-for-finance-advanced",
+    "description": "Excel for Finance (Advanced) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Interview Prep",
+      "Communication",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Operations Associate",
+      "Legal Assistant",
+      "Cloud/DevOps Engineer",
+      "Digital Marketer",
+      "Journalist"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "FP&A & Budgeting",
+    "department": "Commerce",
+    "difficulty": "Advanced",
+    "duration": "12 months",
+    "slug": "fp-a-budgeting",
+    "description": "FP&A & Budgeting is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Teamwork",
+      "Communication",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "UI/UX Designer",
+      "Graphic Designer",
+      "Frontend Engineer",
+      "Backend Engineer",
+      "Journalist"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "FinTech & Digital Payments",
+    "department": "Commerce",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "fintech-digital-payments",
+    "description": "FinTech & Digital Payments is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Accounting",
+      "GST",
+      "Excel",
+      "Valuation",
+      "Audit",
+      "Budgeting",
+      "Interview Prep",
+      "Communication",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Frontend Engineer",
+      "Journalist",
+      "Nurse Assistant",
+      "Accounting Associate",
+      "UI/UX Designer"
+    ],
+    "tools": [
+      "Tally (concepts)",
+      "Excel",
+      "Zoho Books (trial)"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Medical & Healthcare Foundations",
+    "department": "Healthcare",
+    "difficulty": "Intermediate",
+    "duration": "12 months",
+    "slug": "medical-healthcare-foundations",
+    "description": "Medical & Healthcare Foundations is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Teamwork",
+      "Presentation",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Backend Engineer",
+      "Graphic Designer",
+      "Journalist",
+      "Business Analyst",
+      "Full-Stack Developer"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Nursing Basics & Patient Care",
+    "department": "Healthcare",
+    "difficulty": "Advanced",
+    "duration": "8–10 months",
+    "slug": "nursing-basics-patient-care",
+    "description": "Nursing Basics & Patient Care is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Problem Solving",
+      "Documentation",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "UI/UX Designer",
+      "Full-Stack Developer",
+      "Frontend Engineer",
+      "Operations Associate",
+      "Finance Analyst"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Pharmacy & Pharmacology Basics",
+    "department": "Healthcare",
+    "difficulty": "Intermediate",
+    "duration": "6 months",
+    "slug": "pharmacy-pharmacology-basics",
+    "description": "Pharmacy & Pharmacology Basics is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Teamwork",
+      "Interview Prep",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Backend Engineer",
+      "Finance Analyst",
+      "Journalist",
+      "Full-Stack Developer",
+      "Cloud/DevOps Engineer"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Physiotherapy Essentials",
+    "department": "Healthcare",
+    "difficulty": "Advanced",
+    "duration": "12 months",
+    "slug": "physiotherapy-essentials",
+    "description": "Physiotherapy Essentials is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Problem Solving",
+      "Documentation",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Digital Marketer",
+      "Journalist",
+      "Backend Engineer",
+      "Finance Analyst",
+      "UI/UX Designer"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Public Health & Epidemiology",
+    "department": "Healthcare",
+    "difficulty": "Advanced",
+    "duration": "6 months",
+    "slug": "public-health-epidemiology",
+    "description": "Public Health & Epidemiology is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Interview Prep",
+      "Presentation",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Operations Associate",
+      "Cybersecurity Analyst",
+      "Full-Stack Developer",
+      "Cloud/DevOps Engineer",
+      "Journalist"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Health Records & HIM",
+    "department": "Healthcare",
+    "difficulty": "Intermediate",
+    "duration": "12 months",
+    "slug": "health-records-him",
+    "description": "Health Records & HIM is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Teamwork",
+      "Interview Prep",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Data Analyst",
+      "Frontend Engineer",
+      "Finance Analyst",
+      "Business Analyst",
+      "Legal Assistant"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Nutrition & Dietetics",
+    "department": "Healthcare",
+    "difficulty": "Advanced",
+    "duration": "10–12 months",
+    "slug": "nutrition-dietetics",
+    "description": "Nutrition & Dietetics is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Problem Solving",
+      "Teamwork",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Full-Stack Developer",
+      "Business Analyst",
+      "Nurse Assistant",
+      "Data Analyst",
+      "Finance Analyst"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Clinical Research Basics",
+    "department": "Healthcare",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "clinical-research-basics",
+    "description": "Clinical Research Basics is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Interview Prep",
+      "Documentation",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Journalist",
+      "Frontend Engineer",
+      "Business Analyst",
+      "Accounting Associate",
+      "UI/UX Designer"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Hospital Administration",
+    "department": "Healthcare",
+    "difficulty": "Intermediate",
+    "duration": "8–10 months",
+    "slug": "hospital-administration",
+    "description": "Hospital Administration is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Problem Solving",
+      "Interview Prep",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Operations Associate",
+      "Accounting Associate",
+      "Frontend Engineer",
+      "Full-Stack Developer",
+      "UI/UX Designer"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Telemedicine & Digital Health",
+    "department": "Healthcare",
+    "difficulty": "Advanced",
+    "duration": "12 months",
+    "slug": "telemedicine-digital-health",
+    "description": "Telemedicine & Digital Health is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Anatomy",
+      "Ethics",
+      "Patient Records",
+      "Care Plans",
+      "Documentation",
+      "Communication",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Nurse Assistant",
+      "Operations Associate",
+      "Business Analyst",
+      "Backend Engineer",
+      "Digital Marketer"
+    ],
+    "tools": [
+      "EMR Concepts",
+      "Excel/Google Sheets"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Journalism & Mass Communication",
+    "department": "Arts",
+    "difficulty": "Beginner",
+    "duration": "10–12 months",
+    "slug": "journalism-mass-communication",
+    "description": "Journalism & Mass Communication is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Interview Prep",
+      "Documentation",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Nurse Assistant",
+      "Graphic Designer",
+      "Backend Engineer",
+      "Frontend Engineer",
+      "Business Analyst"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Graphic Design (Branding)",
+    "department": "Arts",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "graphic-design-branding",
+    "description": "Graphic Design (Branding) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Interview Prep",
+      "Communication",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Cybersecurity Analyst",
+      "Finance Analyst",
+      "Full-Stack Developer",
+      "Frontend Engineer",
+      "Operations Associate"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Animation & VFX",
+    "department": "Arts",
+    "difficulty": "Advanced",
+    "duration": "10–12 months",
+    "slug": "animation-vfx",
+    "description": "Animation & VFX is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Documentation",
+      "Problem Solving",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Accounting Associate",
+      "UI/UX Designer",
+      "Digital Marketer",
+      "Journalist",
+      "Graphic Designer"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Film & Video Editing",
+    "department": "Arts",
+    "difficulty": "Intermediate",
+    "duration": "12 months",
+    "slug": "film-video-editing",
+    "description": "Film & Video Editing is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Teamwork",
+      "Problem Solving",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Backend Engineer",
+      "Nurse Assistant",
+      "Cloud/DevOps Engineer",
+      "Full-Stack Developer",
+      "Operations Associate"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Photography & Visual Storytelling",
+    "department": "Arts",
+    "difficulty": "Beginner",
+    "duration": "10–12 months",
+    "slug": "photography-visual-storytelling",
+    "description": "Photography & Visual Storytelling is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Teamwork",
+      "Problem Solving",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Cloud/DevOps Engineer",
+      "Graphic Designer",
+      "Accounting Associate",
+      "Full-Stack Developer",
+      "Digital Marketer"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Interior Design Basics",
+    "department": "Arts",
+    "difficulty": "Intermediate",
+    "duration": "8–10 months",
+    "slug": "interior-design-basics",
+    "description": "Interior Design Basics is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Communication",
+      "Presentation",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Finance Analyst",
+      "Data Analyst",
+      "Backend Engineer",
+      "UI/UX Designer",
+      "Journalist"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Fashion Design Essentials",
+    "department": "Arts",
+    "difficulty": "Beginner",
+    "duration": "6 months",
+    "slug": "fashion-design-essentials",
+    "description": "Fashion Design Essentials is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Problem Solving",
+      "Communication",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Backend Engineer",
+      "Frontend Engineer",
+      "Operations Associate",
+      "Full-Stack Developer",
+      "Legal Assistant"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Music Production Basics",
+    "department": "Arts",
+    "difficulty": "Advanced",
+    "duration": "6 months",
+    "slug": "music-production-basics",
+    "description": "Music Production Basics is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Presentation",
+      "Interview Prep",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Cybersecurity Analyst",
+      "Journalist",
+      "Accounting Associate",
+      "Cloud/DevOps Engineer",
+      "Business Analyst"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Creative Writing & Editing",
+    "department": "Arts",
+    "difficulty": "Intermediate",
+    "duration": "12 months",
+    "slug": "creative-writing-editing",
+    "description": "Creative Writing & Editing is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Presentation",
+      "Teamwork",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Data Analyst",
+      "Digital Marketer",
+      "Backend Engineer",
+      "Operations Associate",
+      "Accounting Associate"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Event Management",
+    "department": "Arts",
+    "difficulty": "Intermediate",
+    "duration": "12 months",
+    "slug": "event-management",
+    "description": "Event Management is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Branding",
+      "Typography",
+      "Editing",
+      "Storytelling",
+      "Figma",
+      "Presentation",
+      "Documentation",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Frontend Engineer",
+      "Cloud/DevOps Engineer",
+      "Legal Assistant",
+      "Graphic Designer",
+      "Accounting Associate"
+    ],
+    "tools": [
+      "Figma",
+      "DaVinci Resolve",
+      "Canva"
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Law & Legal Studies (India)",
+    "department": "Public Sector",
+    "difficulty": "Advanced",
+    "duration": "6 months",
+    "slug": "law-legal-studies-india",
+    "description": "Law & Legal Studies (India) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Presentation",
+      "Documentation",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Accounting Associate",
+      "Nurse Assistant",
+      "Digital Marketer",
+      "Journalist",
+      "Backend Engineer"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 52,
+    "title": "UPSC Civil Services Prep",
+    "department": "Public Sector",
+    "difficulty": "Intermediate",
+    "duration": "10–12 months",
+    "slug": "upsc-civil-services-prep",
+    "description": "UPSC Civil Services Prep is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Teamwork",
+      "Documentation",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Cybersecurity Analyst",
+      "Frontend Engineer",
+      "Finance Analyst",
+      "Journalist",
+      "Accounting Associate"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Defence Services (NDA/CDS)",
+    "department": "Public Sector",
+    "difficulty": "Intermediate",
+    "duration": "10–12 months",
+    "slug": "defence-services-nda-cds",
+    "description": "Defence Services (NDA/CDS) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Problem Solving",
+      "Teamwork",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Graphic Designer",
+      "Cloud/DevOps Engineer",
+      "Frontend Engineer",
+      "Digital Marketer",
+      "Legal Assistant"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Teaching & B.Ed Foundations",
+    "department": "Public Sector",
+    "difficulty": "Intermediate",
+    "duration": "6 months",
+    "slug": "teaching-b-ed-foundations",
+    "description": "Teaching & B.Ed Foundations is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Teamwork",
+      "Presentation",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Accounting Associate",
+      "Frontend Engineer",
+      "Business Analyst",
+      "Backend Engineer",
+      "Journalist"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 55,
+    "title": "Social Work & NGOs",
+    "department": "Public Sector",
+    "difficulty": "Intermediate",
+    "duration": "8–10 months",
+    "slug": "social-work-ngos",
+    "description": "Social Work & NGOs is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Problem Solving",
+      "Teamwork",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Frontend Engineer",
+      "Cybersecurity Analyst",
+      "Nurse Assistant",
+      "Graphic Designer",
+      "Data Analyst"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 56,
+    "title": "Indian Polity & Constitution",
+    "department": "Public Sector",
+    "difficulty": "Beginner",
+    "duration": "10–12 months",
+    "slug": "indian-polity-constitution",
+    "description": "Indian Polity & Constitution is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Teamwork",
+      "Problem Solving",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Graphic Designer",
+      "Nurse Assistant",
+      "Frontend Engineer",
+      "Journalist",
+      "Cybersecurity Analyst"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 57,
+    "title": "Cyber Law & IT Act",
+    "department": "Public Sector",
+    "difficulty": "Advanced",
+    "duration": "12 months",
+    "slug": "cyber-law-it-act",
+    "description": "Cyber Law & IT Act is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Teamwork",
+      "Communication",
+      "Interview Prep"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Backend Engineer",
+      "Full-Stack Developer",
+      "Cybersecurity Analyst",
+      "Business Analyst",
+      "Data Analyst"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Criminology & Forensics",
+    "department": "Public Sector",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "criminology-forensics",
+    "description": "Criminology & Forensics is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Accounting Associate",
+      "Digital Marketer",
+      "Legal Assistant",
+      "Operations Associate",
+      "Journalist"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 59,
+    "title": "Disaster Management",
+    "department": "Public Sector",
+    "difficulty": "Intermediate",
+    "duration": "12 months",
+    "slug": "disaster-management",
+    "description": "Disaster Management is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Problem Solving",
+      "Presentation",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Nurse Assistant",
+      "Accounting Associate",
+      "Legal Assistant",
+      "Graphic Designer",
+      "Full-Stack Developer"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 60,
+    "title": "Rural Development & Panchayati Raj",
+    "department": "Public Sector",
+    "difficulty": "Advanced",
+    "duration": "10–12 months",
+    "slug": "rural-development-panchayati-raj",
+    "description": "Rural Development & Panchayati Raj is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Constitution",
+      "Policy",
+      "Acts",
+      "Case Law",
+      "Aptitude",
+      "Teamwork",
+      "Documentation",
+      "Presentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Journalist",
+      "Digital Marketer",
+      "Operations Associate",
+      "Business Analyst",
+      "Legal Assistant"
+    ],
+    "tools": [
+      "Bare Acts (e-Bareacts)",
+      "mPariksha links"
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Hotel Management & Culinary Arts",
+    "department": "Vocational",
+    "difficulty": "Intermediate",
+    "duration": "8–10 months",
+    "slug": "hotel-management-culinary-arts",
+    "description": "Hotel Management & Culinary Arts is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Presentation",
+      "Communication",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Graphic Designer",
+      "Journalist",
+      "Full-Stack Developer",
+      "Digital Marketer",
+      "Data Analyst"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  },
+  {
+    "id": 62,
+    "title": "Travel & Tourism",
+    "department": "Vocational",
+    "difficulty": "Intermediate",
+    "duration": "10–12 months",
+    "slug": "travel-tourism",
+    "description": "Travel & Tourism is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Presentation",
+      "Communication",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "UI/UX Designer",
+      "Business Analyst",
+      "Accounting Associate",
+      "Graphic Designer",
+      "Journalist"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Retail Management",
+    "department": "Vocational",
+    "difficulty": "Beginner",
+    "duration": "8–10 months",
+    "slug": "retail-management",
+    "description": "Retail Management is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Problem Solving",
+      "Communication",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Operations Associate",
+      "Cybersecurity Analyst",
+      "Business Analyst",
+      "Frontend Engineer",
+      "Digital Marketer"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Electrician (Skill)",
+    "department": "Vocational",
+    "difficulty": "Advanced",
+    "duration": "10–12 months",
+    "slug": "electrician-skill",
+    "description": "Electrician (Skill) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Teamwork",
+      "Problem Solving",
+      "Communication"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Full-Stack Developer",
+      "Cybersecurity Analyst",
+      "Graphic Designer",
+      "Finance Analyst",
+      "Accounting Associate"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Automotive Service Technician",
+    "department": "Vocational",
+    "difficulty": "Advanced",
+    "duration": "6 months",
+    "slug": "automotive-service-technician",
+    "description": "Automotive Service Technician is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Communication",
+      "Problem Solving",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Digital Marketer",
+      "Backend Engineer",
+      "Nurse Assistant",
+      "Legal Assistant",
+      "Cybersecurity Analyst"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  },
+  {
+    "id": 66,
+    "title": "Plumbing (Skill)",
+    "department": "Vocational",
+    "difficulty": "Beginner",
+    "duration": "8–10 months",
+    "slug": "plumbing-skill",
+    "description": "Plumbing (Skill) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Documentation",
+      "Problem Solving",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Data Analyst",
+      "Journalist",
+      "Finance Analyst",
+      "Backend Engineer",
+      "Full-Stack Developer"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  },
+  {
+    "id": 67,
+    "title": "Carpentry (Skill)",
+    "department": "Vocational",
+    "difficulty": "Beginner",
+    "duration": "8–10 months",
+    "slug": "carpentry-skill",
+    "description": "Carpentry (Skill) is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Communication",
+      "Documentation",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Nurse Assistant",
+      "Finance Analyst",
+      "Cloud/DevOps Engineer",
+      "Digital Marketer",
+      "Frontend Engineer"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  },
+  {
+    "id": 68,
+    "title": "Beauty & Wellness",
+    "department": "Vocational",
+    "difficulty": "Beginner",
+    "duration": "12 months",
+    "slug": "beauty-wellness",
+    "description": "Beauty & Wellness is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Teamwork",
+      "Presentation",
+      "Problem Solving"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Full-Stack Developer",
+      "UI/UX Designer",
+      "Cloud/DevOps Engineer",
+      "Journalist",
+      "Backend Engineer"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "Bakery & Confectionery",
+    "department": "Vocational",
+    "difficulty": "Beginner",
+    "duration": "10–12 months",
+    "slug": "bakery-confectionery",
+    "description": "Bakery & Confectionery is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Teamwork",
+      "Presentation",
+      "Documentation"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Finance Analyst",
+      "UI/UX Designer",
+      "Operations Associate",
+      "Frontend Engineer",
+      "Nurse Assistant"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Digital Entrepreneurship",
+    "department": "Vocational",
+    "difficulty": "Advanced",
+    "duration": "10–12 months",
+    "slug": "digital-entrepreneurship",
+    "description": "Digital Entrepreneurship is designed for Indian students and early professionals who want practical, job-ready skills. The course blends solid theory with hands-on projects so you build a confident portfolio. We focus on tools widely used by Indian companies and cover interview-style questions as they are asked on campus and off-campus drives. Each module includes real datasets or business cases from sectors like BFSI, retail, healthcare, logistics, or government portals. You’ll practice with free or community editions of industry tools so there’s no paywall. Wherever relevant, we point you to Indian regulations, policy context, and exam-style references. By the end, you will complete 2–4 mini-projects and one polished capstone reflecting a local use-case—for example, a GST-ready invoicing tool, a district health dashboard, or a performance-optimized web app deployed on a low-cost cloud.",
+    "skills_gained": [
+      "Customer Service",
+      "Operations",
+      "Safety",
+      "Hygiene",
+      "Problem Solving",
+      "Communication",
+      "Teamwork"
+    ],
+    "outcomes": [
+      "Build a credible portfolio with India-context projects",
+      "Understand interview expectations and case style questions",
+      "Operate common industry tools without paid licenses",
+      "Plan a capstone that solves a local business or civic problem"
+    ],
+    "projects": [
+      "Mini Project: implement a focused feature or analysis over 3–5 days",
+      "Case Study: write a 1-page breakdown of your approach and value",
+      "Capstone: 2–3 weeks polished project with README, screenshots, and a short video"
+    ],
+    "prerequisites": [
+      "Basic computer literacy",
+      "Willingness to learn"
+    ],
+    "jobs_india": [
+      "Journalist",
+      "UI/UX Designer",
+      "Nurse Assistant",
+      "Business Analyst",
+      "Digital Marketer"
+    ],
+    "tools": [
+      "SOP & Safety Checklists",
+      "Docs/Templates"
+    ]
+  }
+]
